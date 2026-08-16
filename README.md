@@ -16,6 +16,12 @@ The recommended setup is to place the ROM at this exact path inside the mod:
 baseroms/crystal.gbc
 ```
 
+The importer also accepts the newer `roms/` layout used by some launchers:
+
+```text
+roms/crystal.gbc
+```
+
 For a downloaded release ZIP:
 
 1. Open the downloaded `CRYSTAL_251` release ZIP with an archive manager.
@@ -43,7 +49,7 @@ CRYSTAL_251/baseroms/crystal.gbc
 ```
 
 The following filenames are recognized at either the mod root or inside
-`baseroms/`:
+`roms/` or `baseroms/`:
 
 ```text
 pokemon_crystal.gbc

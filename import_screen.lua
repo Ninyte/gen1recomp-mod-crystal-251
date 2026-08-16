@@ -5,6 +5,10 @@ local Cache = require("mods.CRYSTAL_251.lib.cache")
 
 Screen.ROM_DIR = "baseroms"
 local PREFERRED_ROMS = {
+  "roms/pokemon_crystal.gbc",
+  "roms/pokemon_crystal_version.gbc",
+  "roms/crystal.gbc",
+  "roms/baserom.gbc",
   "baseroms/pokemon_crystal.gbc",
   "baseroms/pokemon_crystal_version.gbc",
   "baseroms/crystal.gbc",

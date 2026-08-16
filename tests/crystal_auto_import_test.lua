@@ -14,6 +14,7 @@ love = {
 
 local files = {
   ["baseroms/crystal.gbc"] = "wrong-rom",
+  ["roms/crystal.gbc"] = "wrong-rom",
   ["baseroms/baserom.gbc"] = "good-rom",
 }
 local stored = {}
@@ -32,6 +33,8 @@ Screen._resetAutoCandidate()
 local found = Screen.findRom()
 T.eq(found and found.path, "baseroms/baserom.gbc",
   "sandbox discovery reads a supported named ROM through mod:read")
+T.eq(files["roms/crystal.gbc"], "wrong-rom",
+  "roms inventory stays available for later discovery checks")
 T.eq(found and found.revision.id, "crystal-us-11",
   "sandbox discovery identifies the supported revision")
 T.check(Screen.romPresent(), "supported mod-owned Crystal ROM is present")

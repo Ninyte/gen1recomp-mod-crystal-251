@@ -280,6 +280,8 @@ function Cache.importPackaged()
   if memoryContent then return memoryContent end
   if not (modRef and type(modRef.read) == "function") then return nil end
   local names = {
+    "roms/pokemon_crystal.gbc", "roms/pokemon_crystal_version.gbc",
+    "roms/crystal.gbc", "roms/baserom.gbc",
     "baseroms/pokemon_crystal.gbc", "baseroms/pokemon_crystal_version.gbc",
     "baseroms/crystal.gbc", "baseroms/baserom.gbc",
     "pokemon_crystal.gbc", "pokemon_crystal_version.gbc",
